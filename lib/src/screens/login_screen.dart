@@ -29,9 +29,9 @@ class _LoginScreenState extends State<LoginScreen> {
       builder: (context) => AlertDialog(
         title: const Text('Bem-vindo ao Sistema de Estoque'),
         content: const Text(
-          'Essa é uma versão de demonstração.\n\n'
-          'Para acessar o sistema, basta clicar em "Entrar", não precisa fazer login.\n\n'
-          'O sistema não está ligado a um banco de dados, então ao recarregar o site, as informações serão resetadas.',
+          'Este é um sistema de demonstração.\n\n'
+          'Para visualizar o funcionamento, basta clicar em Entrar — não é necessário informar senha.\n\n'
+          'Nenhum dado é salvo ou enviado ao servidor.',
         ),
         actions: [
           TextButton(
